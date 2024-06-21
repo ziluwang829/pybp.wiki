@@ -1,33 +1,8 @@
-Welcome to the pybp wiki!
+# HTML Example
 
+This is a Markdown section.
 
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Tab Panel Example</title>
-    <style>
-        .tab-container {
-            display: flex;
-            cursor: pointer;
-        }
-        .tab {
-            padding: 10px 20px;
-            border: 1px solid #ccc;
-            border-bottom: none;
-            background-color: #f1f1f1;
-        }
-        .tab.active {
-            background-color: #fff;
-            border-top: 2px solid #007bff;
-        }
-        .tab-content {
-            padding: 20px;
-            border: 1px solid #ccc;
-            border-top: none;
-        }
-    </style>
-</head>
-<body>
+## Tab Panel
 
 <div class="tab-container">
     <div class="tab active" onclick="switchTab('tab1')">Tab 1</div>
@@ -61,5 +36,25 @@ Welcome to the pybp wiki!
     }
 </script>
 
-</body>
-</html>
+<style>
+    .tab-container {
+        display: flex;
+        cursor: pointer;
+    }
+    .tab {
+        padding: 10px 20px;
+        border: 1px solid #ccc;
+        border-bottom: none;
+        background-color: #f1f1f1;
+    }
+    .tab.active {
+        background-color: #fff;
+        border-top: 2px solid #007bff;
+    }
+    .tab-content {
+        padding: 20px;
+        border: 1px solid #ccc;
+        border-top: none;
+    }
+</style>
+
